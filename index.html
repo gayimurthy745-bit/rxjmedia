@@ -25,15 +25,16 @@
       text-align: center;
       margin-bottom: 3.5rem;
     }
-    header h1 {
-      font-size: 2.25rem;
-      letter-spacing: 0.15em;
-      text-transform: lowercase;
-      font-weight: 700;
+    .logo {
+      max-width: 280px;
+      width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto 0.75rem;
+      mix-blend-mode: screen; /* Makes the black logo background transparent */
     }
     header p {
       color: #9ca3af;
-      margin-top: 0.5rem;
       font-size: 1rem;
     }
     .video-grid {
@@ -90,7 +91,7 @@
 
   <div class="container">
     <header>
-      <h1>rxjmedia</h1>
+      <img src="IMG_0228.PNG" alt="rxjmedia" class="logo">
       <p>Shooting &bull; Video Editing &bull; Visual Storytelling</p>
     </header>
 
@@ -99,7 +100,7 @@
       <div class="video-card">
         <div class="video-wrapper">
           <iframe 
-            src="https://youtube.com" 
+            src="https://www.youtube.com/embed/VIDEO_ID_1" 
             title="Project 1" 
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
             allowfullscreen>
@@ -107,31 +108,3 @@
         </div>
         <div class="video-info">
           <h3>Commercial / Brand Reel</h3>
-          <span>Shot &amp; Edited by rxjmedia</span>
-        </div>
-      </div>
-
-      <!-- Sample 2: Replace VIDEO_ID_2 with your YouTube video ID -->
-      <div class="video-card">
-        <div class="video-wrapper">
-          <iframe 
-            src="https://youtube.com" 
-            title="Project 2" 
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-            allowfullscreen>
-          </iframe>
-        </div>
-        <div class="video-info">
-          <h3>Event / Music Video</h3>
-          <span>Cinematography &amp; Color Grade</span>
-        </div>
-      </div>
-    </main>
-
-    <footer>
-      <p>Bookings &amp; Inquiries: <a href="mailto:hello@rxjmedia.com">hello@rxjmedia.com</a></p>
-    </footer>
-  </div>
-
-</body>
-</html>
