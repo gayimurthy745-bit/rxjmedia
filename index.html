@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>rxjmedia — Cinematography & Video Editing</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: #0b0b0d;
+      color: #f4f4f6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      padding: 3rem 1.5rem;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 3.5rem;
+    }
+    header h1 {
+      font-size: 2.25rem;
+      letter-spacing: 0.15em;
+      text-transform: lowercase;
+      font-weight: 700;
+    }
+    header p {
+      color: #9ca3af;
+      margin-top: 0.5rem;
+      font-size: 1rem;
+    }
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2rem;
+    }
+    .video-card {
+      background: #141418;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #222228;
+    }
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+      height: 0;
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .video-info {
+      padding: 1rem 1.25rem;
+    }
+    .video-info h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+    .video-info span {
+      font-size: 0.85rem;
+      color: #9ca3af;
+    }
+    footer {
+      text-align: center;
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid #1f1f24;
+      color: #9ca3af;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #f4f4f6;
+      text-decoration: none;
+      border-bottom: 1px solid #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>rxjmedia</h1>
+      <p>Shooting &bull; Video Editing &bull; Visual Storytelling</p>
+    </header>
+
+    <main class="video-grid">
+      <!-- Sample 1: Replace VIDEO_ID_1 with your YouTube video ID -->
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe 
+            src="https://youtube.com" 
+            title="Project 1" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="video-info">
+          <h3>Commercial / Brand Reel</h3>
+          <span>Shot &amp; Edited by rxjmedia</span>
+        </div>
+      </div>
+
+      <!-- Sample 2: Replace VIDEO_ID_2 with your YouTube video ID -->
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe 
+            src="https://youtube.com" 
+            title="Project 2" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="video-info">
+          <h3>Event / Music Video</h3>
+          <span>Cinematography &amp; Color Grade</span>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>Bookings &amp; Inquiries: <a href="mailto:hello@rxjmedia.com">hello@rxjmedia.com</a></p>
+    </footer>
+  </div>
+
+</body>
+</html>
